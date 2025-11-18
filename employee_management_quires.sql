@@ -3,7 +3,7 @@ left join in employee.id_team = team.id where(id_team is null);
 
 
 select employee.first_name,employee.last_name from leave right join employee 
-on leave employee on leave.id_employee = employee.id where(id_team is null);
+on leave employee on leave.id_employee = employee.id where(leave.id_employee is null);
 
 
 select leave.id,leave.start_date,leave.end_date,employee.first_name,employee.last_name,
